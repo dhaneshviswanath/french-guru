@@ -1,0 +1,6 @@
+{
+  "name": "French Guru",
+  "description": "Full-stack French tuition learning management system with role-based dashboards, daily practice, live classes, exams, checkout, and PDF certificates.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
